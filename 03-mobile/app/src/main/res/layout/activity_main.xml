@@ -1,0 +1,24 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main" android:layout_width="match_parent"
+    android:layout_height="match_parent" android:fillViewport="true" android:background="#FFF8F0">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="HAMBURGUERIA Z" android:textSize="28sp" android:textStyle="bold" android:textColor="#FFFFFF" android:gravity="center" android:background="#C2410C" android:padding="24dp"/>
+        <ImageView android:id="@+id/logoHamburguer" android:layout_width="match_parent" android:layout_height="140dp" android:src="@drawable/logo_hamburguer" android:scaleType="fitCenter" android:contentDescription="Logo da HamburgueriaZ"/>
+        <TextView style="@style/EstiloTexto" android:text="FAÇA SEU PEDIDO"/>
+        <EditText android:id="@+id/nomeCliente" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Nome do cliente" android:inputType="textPersonName" android:textColor="#292018" android:textColorHint="#78716C"/>
+        <TextView style="@style/EstiloTexto" android:text="ADICIONAIS"/>
+        <CheckBox android:id="@+id/checkBacon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Bacon (+ R$ 2,00)" android:textColor="#292018" android:buttonTint="#C2410C"/>
+        <CheckBox android:id="@+id/checkQueijo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Queijo (+ R$ 2,00)" android:textColor="#292018" android:buttonTint="#C2410C"/>
+        <CheckBox android:id="@+id/checkOnion" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Onion Rings (+ R$ 3,00)" android:textColor="#292018" android:buttonTint="#C2410C"/>
+        <TextView style="@style/EstiloTexto" android:text="QUANTIDADE"/>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center">
+            <Button android:id="@+id/btnSubtrair" android:layout_width="64dp" android:layout_height="wrap_content" android:backgroundTint="#C2410C" android:textColor="#FFFFFF" android:text="-"/>
+            <TextView android:id="@+id/txtQuantidade" android:layout_width="80dp" android:layout_height="wrap_content" android:gravity="center" android:text="1" android:textSize="24sp" android:textColor="#292018"/>
+            <Button android:id="@+id/btnSomar" android:layout_width="64dp" android:layout_height="wrap_content" android:backgroundTint="#C2410C" android:textColor="#FFFFFF" android:text="+"/>
+        </LinearLayout>
+        <TextView style="@style/EstiloTexto" android:text="RESUMO DO PEDIDO"/>
+        <TextView android:id="@+id/txtTotal" style="@style/EstiloTexto" android:text="R$ 20,00"/>
+        <TextView android:id="@+id/txtResumo" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#292018"/>
+        <Button android:id="@+id/btnEnviar" android:layout_width="match_parent" android:layout_height="wrap_content" android:backgroundTint="#C2410C" android:textColor="#FFFFFF" android:text="ENVIAR PEDIDO"/>
+    </LinearLayout>
+</ScrollView>

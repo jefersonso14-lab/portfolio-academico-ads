@@ -1,0 +1,23 @@
+enable
+configure terminal
+hostname COMPRAS
+vlan 30
+ name COMPRAS_1
+ exit
+vlan 40
+ name COMPRAS_2
+ exit
+interface range fastEthernet 0/1 - 12
+ switchport mode access
+ switchport access vlan 30
+ exit
+interface range fastEthernet 0/13 - 24
+ switchport mode access
+ switchport access vlan 40
+ exit
+interface gigabitEthernet 0/1
+ switchport mode trunk
+ switchport trunk allowed vlan 30,40
+ exit
+end
+write memory

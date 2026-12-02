@@ -1,0 +1,23 @@
+enable
+configure terminal
+hostname TI-INTERNO
+vlan 50
+ name TI_1
+ exit
+vlan 60
+ name TI_2
+ exit
+interface range fastEthernet 0/1 - 12
+ switchport mode access
+ switchport access vlan 50
+ exit
+interface range fastEthernet 0/13 - 24
+ switchport mode access
+ switchport access vlan 60
+ exit
+interface gigabitEthernet 0/1
+ switchport mode trunk
+ switchport trunk allowed vlan 50,60
+ exit
+end
+write memory

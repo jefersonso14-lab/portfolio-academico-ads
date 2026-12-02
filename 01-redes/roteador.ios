@@ -1,0 +1,64 @@
+enable
+configure terminal
+hostname SUPERTECH
+interface gigabitEthernet 0/0
+ no shutdown
+ exit
+interface gigabitEthernet 0/0.10
+ encapsulation dot1Q 10
+ ip address 192.168.1.1 255.255.255.240
+ exit
+interface gigabitEthernet 0/0.20
+ encapsulation dot1Q 20
+ ip address 192.168.1.17 255.255.255.240
+ exit
+interface gigabitEthernet 0/0.30
+ encapsulation dot1Q 30
+ ip address 192.168.1.33 255.255.255.240
+ exit
+interface gigabitEthernet 0/0.40
+ encapsulation dot1Q 40
+ ip address 192.168.1.49 255.255.255.240
+ exit
+interface gigabitEthernet 0/0.50
+ encapsulation dot1Q 50
+ ip address 192.168.1.65 255.255.255.240
+ exit
+interface gigabitEthernet 0/0.60
+ encapsulation dot1Q 60
+ ip address 192.168.1.81 255.255.255.240
+ exit
+interface gigabitEthernet 0/0.70
+ encapsulation dot1Q 70
+ ip address 192.168.1.97 255.255.255.240
+ exit
+interface gigabitEthernet 0/0.80
+ encapsulation dot1Q 80
+ ip address 192.168.1.113 255.255.255.240
+ exit
+ip dhcp excluded-address 192.168.1.33
+ip dhcp excluded-address 192.168.1.46
+ip dhcp pool COMPRAS_VLAN30
+ network 192.168.1.32 255.255.255.240
+ default-router 192.168.1.33
+ exit
+ip dhcp excluded-address 192.168.1.49
+ip dhcp excluded-address 192.168.1.62
+ip dhcp pool COMPRAS_VLAN40
+ network 192.168.1.48 255.255.255.240
+ default-router 192.168.1.49
+ exit
+ip dhcp excluded-address 192.168.1.97
+ip dhcp excluded-address 192.168.1.110
+ip dhcp pool INFRA_VLAN70
+ network 192.168.1.96 255.255.255.240
+ default-router 192.168.1.97
+ exit
+ip dhcp excluded-address 192.168.1.113
+ip dhcp excluded-address 192.168.1.126
+ip dhcp pool INFRA_VLAN80
+ network 192.168.1.112 255.255.255.240
+ default-router 192.168.1.113
+ exit
+end
+write memory

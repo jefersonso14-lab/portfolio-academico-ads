@@ -1,0 +1,23 @@
+enable
+configure terminal
+hostname ENGENHARIA
+vlan 10
+ name ENGENHARIA_1
+ exit
+vlan 20
+ name ENGENHARIA_2
+ exit
+interface range fastEthernet 0/1 - 12
+ switchport mode access
+ switchport access vlan 10
+ exit
+interface range fastEthernet 0/13 - 24
+ switchport mode access
+ switchport access vlan 20
+ exit
+interface gigabitEthernet 0/1
+ switchport mode trunk
+ switchport trunk allowed vlan 10,20
+ exit
+end
+write memory

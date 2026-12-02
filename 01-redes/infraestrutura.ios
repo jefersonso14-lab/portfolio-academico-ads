@@ -1,0 +1,23 @@
+enable
+configure terminal
+hostname INFRAESTRUTURA
+vlan 70
+ name INFRAESTRUTURA_1
+ exit
+vlan 80
+ name INFRAESTRUTURA_2
+ exit
+interface range fastEthernet 0/1 - 12
+ switchport mode access
+ switchport access vlan 70
+ exit
+interface range fastEthernet 0/13 - 24
+ switchport mode access
+ switchport access vlan 80
+ exit
+interface gigabitEthernet 0/1
+ switchport mode trunk
+ switchport trunk allowed vlan 70,80
+ exit
+end
+write memory

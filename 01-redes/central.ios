@@ -1,0 +1,35 @@
+enable
+configure terminal
+hostname CENTRAL
+vlan 10
+ name ENGENHARIA_1
+ exit
+vlan 20
+ name ENGENHARIA_2
+ exit
+vlan 30
+ name COMPRAS_1
+ exit
+vlan 40
+ name COMPRAS_2
+ exit
+vlan 50
+ name TI_1
+ exit
+vlan 60
+ name TI_2
+ exit
+vlan 70
+ name INFRAESTRUTURA_1
+ exit
+vlan 80
+ name INFRAESTRUTURA_2
+ exit
+interface range fastEthernet 0/1 - 4
+ switchport mode trunk
+ exit
+interface gigabitEthernet 0/1
+ switchport mode trunk
+ exit
+end
+write memory
