@@ -1,16 +1,16 @@
 ID;Funcionalidade;Prioridade;Responsável fictício;Sprint;Entrega prevista;Etapa simulada;Critérios de aceitação
-PB01;Login e controle de acesso;Alta;Lucas;01;2026-11-13;Concluído;Autenticação válida; bloquear credenciais inválidas; permissões por perfil
-PB02;Cadastro de colaboradores;Alta;Mariana;01;2026-11-16;Concluído;Cadastrar e editar; impedir duplicidade
-PB03;Cadastro de OS e clientes;Alta;Rafael;01;2026-11-18;Concluído;Cadastrar OS e cliente; pesquisar; vincular solicitações
-PB04;Solicitação de viagens;Alta;Lucas;01;2026-11-20;Concluído;Destino, período, colaboradores, OS e status
-PB05;Aprovação pelo gestor;Alta;Camila;02;2026-11-30;Em testes;Aprovar ou rejeitar; registrar decisão; notificar
-PB06;Controle de passagens;Alta;Camila;02;2026-12-01;Em testes;Horários, valores, fornecedores e comprovantes
-PB07;Controle de hospedagens;Alta;Mariana;02;2026-12-02;Em desenvolvimento;Check-in/out, hotel, diárias e total
-PB08;Locação de veículos;Alta;Rafael;02;2026-12-03;Em desenvolvimento;Locadora, categoria, retirada, devolução e custos
-PB09;Controle de alimentação;Média;Lucas;03;2026-12-09;A fazer;Registrar refeições; editar valores; total por colaborador
-PB10;Dashboard de custos;Média;Rafael;02;2026-12-04;Em desenvolvimento;Totais por categoria; filtros OS/cliente; gráficos
-PB11;Notificações de retorno;Média;Mariana;03;2026-12-10;A fazer;Alertar sobre retorno próximo; atualizar após alteração
-PB12;Histórico de solicitações;Média;Lucas;03;2026-12-11;A fazer;Registrar data e usuário; pesquisar; preservar histórico
-PB13;Exportação de relatórios;Média;Rafael;04;2026-12-15;Product Backlog;PDF e Excel; filtros e totais
-PB14;Avaliação de fornecedores;Baixa;Mariana;04;2026-12-17;Product Backlog;Notas e comentários; histórico e indicadores
-PB15;Personalização do sistema;Baixa;Lucas;04;2026-12-18;Product Backlog;Preferências, acessibilidade e persistência
+PB01;Login e controle de acesso;Alta;Lucas;01;2026-11-13;Concluído;"Autenticação válida; bloquear credenciais inválidas; permissões por perfil"
+PB02;Cadastro de colaboradores;Alta;Mariana;01;2026-11-16;Concluído;"Cadastrar e editar; impedir duplicidade"
+PB03;Cadastro de OS e clientes;Alta;Rafael;01;2026-11-18;Concluído;"Cadastrar OS e cliente; pesquisar; vincular solicitações"
+PB04;Solicitação de viagens;Alta;Lucas;01;2026-11-20;Concluído;"Destino, período, colaboradores, OS e status"
+PB05;Aprovação pelo gestor;Alta;Camila;02;2026-11-30;Em testes;"Aprovar ou rejeitar; registrar decisão; notificar"
+PB06;Controle de passagens;Alta;Camila;02;2026-12-01;Em testes;"Horários, valores, fornecedores e comprovantes"
+PB07;Controle de hospedagens;Alta;Mariana;02;2026-12-02;Em desenvolvimento;"Check-in/out, hotel, diárias e total"
+PB08;Locação de veículos;Alta;Rafael;02;2026-12-03;Em desenvolvimento;"Locadora, categoria, retirada, devolução e custos"
+PB09;Controle de alimentação;Média;Lucas;03;2026-12-09;A fazer;"Registrar refeições; editar valores; total por colaborador"
+PB10;Dashboard de custos;Média;Rafael;02;2026-12-04;Em desenvolvimento;"Totais por categoria; filtros OS/cliente; gráficos"
+PB11;Notificações de retorno;Média;Mariana;03;2026-12-10;A fazer;"Alertar sobre retorno próximo; atualizar após alteração"
+PB12;Histórico de solicitações;Média;Lucas;03;2026-12-11;A fazer;"Registrar data e usuário; pesquisar; preservar histórico"
+PB13;Exportação de relatórios;Média;Rafael;04;2026-12-15;Product Backlog;"PDF e Excel; filtros e totais"
+PB14;Avaliação de fornecedores;Baixa;Mariana;04;2026-12-17;Product Backlog;"Notas e comentários; histórico e indicadores"
+PB15;Personalização do sistema;Baixa;Lucas;04;2026-12-18;Product Backlog;"Preferências, acessibilidade e persistência"

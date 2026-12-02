@@ -2,7 +2,7 @@
 Aplicativo Android de pedidos de hambúrguer, com Java e XML. Versão de referência reconstruída para portfólio; não é um projeto Gradle completo.
 
 ## Instalação
-No Android Studio, crie Empty Views Activity, Java, pacote com.example.hamburgueriaz e minSdk 23. Copie os arquivos de app/src/main/ para os caminhos correspondentes. Insira o estilo de res/values/estilo_texto.xml sem apagar o tema gerado. Use o Manifest criado pelo template. Compile e execute no emulador.
+No Android Studio, crie Empty Views Activity, Java, pacote com.example.hamburgueriaz e minSdk 23. Copie os arquivos de app/src/main/ para os caminhos correspondentes. Mantenha res/values/estilo_texto.xml como arquivo separado e preserve o tema gerado. Se EstiloTexto já existir em themes.xml, remova apenas a definição duplicada. Use o Manifest criado pelo template. Compile e execute no emulador.
 
 ## Regras
 Hambúrguer R$20; bacon R$2; queijo R$2; onion rings R$3, por unidade. Quantidade nunca negativa. Enviar pedido apresenta resumo e abre aplicativo de e-mail por ACTION_SENDTO, com assunto e corpo preenchidos. Nenhum envio automático ou destinatário predefinido.
